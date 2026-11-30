@@ -250,9 +250,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .feat .txt p { font-size: 14px; line-height: 1.7; color: var(--cream); opacity: .92; margin: 0 0 16px; white-space: pre-wrap; }
   .feat .img { min-height: 260px; width: 100%; height: 100%; object-fit: cover; object-position: center 55%; display: block; }
   .ncard { overflow: hidden; }
-  .feat .ytbox { position: relative; overflow: hidden; background: #000; }
-  .feat .ytbox img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-  .feat .ytbox img.bars { height: 133.4%; top: -16.7%; }
+  /* miniaturka YouTube w wyróżnionej aktualności: zawsze cały kadr 16:9, wyśrodkowany w pionie */
+  .feat .ytbox { position: relative; overflow: hidden; background: transparent; min-height: 0; height: auto;
+    aspect-ratio: 16 / 9; align-self: center; margin: 22px 22px 22px 0; border-radius: 14px; }
+  .feat .ytbox img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; }
+  @media (max-width: 760px) { .feat .ytbox { margin: 0; border-radius: 0; } .feat .ytbox img { border-radius: 0; } }
   .ncard .nimg-wrap { display: block; margin: -20px -22px 14px; }
   .ncard .nimg-wrap .nimg { margin: 0; width: 100%; }
   .ncard .nimg-wrap:hover .nimg { filter: brightness(1.08); }
