@@ -33,7 +33,7 @@
      {"id":"identyfikator z linku youtube.com/watch?v=...","title":"...","date":"RRRR-MM-DD"}
    ================================================================== */
 
-window.BUILD_DATE = "2026-11-26";
+window.BUILD_DATE = "2026-11-30";
 
 window.BAKED_PEOPLE = [
   {
@@ -401,6 +401,15 @@ window.BAKED_PEOPLE = [
 
 window.BAKED_NEWS = [
   {
+    "id": "mindblow-mc-2026-11",
+    "tag": "Mindblow",
+    "title": "Mindblow: jak przetrwać kryzys na studiach — rozmowa z Małgorzatą Czerwonką",
+    "text": "Zwątpienie w kierunek i myśl, żeby rzucić studia, zna wielu z nas. W nowym odcinku Karolina Dembicka i Filip Wiśniewski rozmawiają z Małgorzatą Czerwonką o tym, jak przejść przez akademickie zakręty, nie stracić motywacji i nie podejmować decyzji pod wpływem chwilowego wypalenia. Szczera rozmowa nagrana w studiu Radia Sfera. Premiera 30 listopada.",
+    "link": "https://www.youtube.com/watch?v=LM3GR709i6A",
+    "spotify": "https://open.spotify.com/episode/4ct65Slmrdoas2buwbFNxy",
+    "date": "2026-11-30"
+  },
+  {
     "id": "mindblow-aw-2026-11",
     "tag": "Mindblow",
     "title": "Mindblow: praca Antoniego Wałejko — ironia po polsku i po koreańsku",
@@ -461,6 +470,7 @@ window.BAKED_NEWS = [
 ];
 
 window.BAKED_VIDS = [
+  {"id": "LM3GR709i6A", "title": "Jak przetrwać kryzys na studiach i uniknąć drop-outu? | Małgorzata Czerwonka | Studenckie Mind Blowy", "date": "2026-11-30"},
   {"id": "TpjJXPKpAtg", "title": "Studenckie mind-blowy, czyli rozmowy o pracach naszych studentów. Praca Antoniego Wałejko", "date": "2026-11-23"},
   {"id": "xSWnNYdnacg", "title": "Na co komu dziś - Mikstalk", "date": "2026-11-16"},
   {"id": "FpaQGGYBC90", "title": "Filip i Świat Jutra | CYBERPUNK - Wszczepy, tożsamość, granica między mną a maszyną", "date": "2026-11-02"},
