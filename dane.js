@@ -33,7 +33,7 @@
      {"id":"identyfikator z linku youtube.com/watch?v=...","title":"...","date":"RRRR-MM-DD"}
    ================================================================== */
 
-window.BUILD_DATE = "2026-11-30";
+window.BUILD_DATE = "2026-12-05";
 
 window.BAKED_PEOPLE = [
   {
@@ -267,21 +267,6 @@ window.BAKED_PEOPLE = [
       "Należę do pięciu sekcji Toruńskiego Koła Kognitywistycznego: Myśloteki, Zespołu R, Sekcji Użytkownika, Sekcji VR i KogniKotów. W wolnym czasie uwielbiam rysować, robić eksperymentalne makijaże, jeździć konno i spotykać się ze znajomymi. Kocham nowe doświadczenia, a poszerzanie horyzontów sprawia mi wielką satysfakcję. Myśloteka górą!"
     ],
     "photoPos": "50% 50%"
-  },
-  {
-    "id": "seed-15",
-    "name": "Antoni Wałejko",
-    "role": "Prowadzący",
-    "team": "Prowadzący",
-    "circle": "TKK",
-    "phone": "",
-    "email": "",
-    "album": "",
-    "bio": "",
-    "photo": {
-      "t": 0
-    },
-    "createdAt": "2026-11-18"
   },
   {
     "id": "seed-16",
