@@ -303,11 +303,16 @@ window.BAKED_PEOPLE = [
     "phone": "",
     "email": "",
     "album": "",
-    "bio": "",
+    "bio": "Docina nagrania, a zawodowo deski. Zmontuje filmik, a jak trzeba — i kuchnię.",
     "photo": {
-      "t": 0
+      "t": 1,
+      "u": "ekipa-jakub-worzala.webp"
     },
-    "createdAt": "2026-11-18"
+    "createdAt": "2026-11-18",
+    "about": [
+      "Docinam nagrania, a zawodowo deski. Zmontuję filmik, a jak chcesz, to mogę ci ogarnąć montaż kuchni."
+    ],
+    "photoPos": "50% 50%"
   },
   {
     "id": "seed-18",
