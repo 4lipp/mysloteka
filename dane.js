@@ -33,7 +33,7 @@
      {"id":"identyfikator z linku youtube.com/watch?v=...","title":"...","date":"RRRR-MM-DD"}
    ================================================================== */
 
-window.BUILD_DATE = "2026-12-05";
+window.BUILD_DATE = "2026-12-06";
 
 window.BAKED_PEOPLE = [
   {
@@ -314,11 +314,17 @@ window.BAKED_PEOPLE = [
     "phone": "",
     "email": "",
     "album": "",
-    "bio": "",
+    "bio": "Student drugiego roku kognitywistyki, w Myślotece zajmuje się montażem. Biega, gra, uczy się grać na skrzypcach.",
     "photo": {
-      "t": 0
+      "t": 1,
+      "u": "ekipa-krzysztof-heciak.webp"
     },
-    "createdAt": "2026-11-18"
+    "createdAt": "2026-11-18",
+    "about": [
+      "Hej hej hej, jestem Krzyś i jestem studentem drugiego roku na pięknym kierunku, jak można się domyślić ✨Kognitywistyka✨, oraz będę zajmował się montażem w podcaście Myśloteki!!!",
+      "Na co dzień zajmuję się wszystkim i niczym. Biegam, gram w gry, w ostatnim czasie zacząłem naukę gry na skrzypcach, robię dużo przypadkowych rzeczy i próbuję zdać mój warunek z neuroanatomii ;–; Także w skrócie: szukam po swojemu, co chcę robić w życiu, i przywędrowałem tutaj."
+    ],
+    "photoPos": "50% 50%"
   },
   {
     "id": "seed-19",
