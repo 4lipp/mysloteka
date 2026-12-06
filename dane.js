@@ -132,12 +132,16 @@ window.BAKED_PEOPLE = [
     "phone": "",
     "email": "",
     "album": "",
-    "bio": "Ekipa social mediów — profile, posty i społeczność słuchaczy.",
+    "bio": "Ekipa social mediów — tworzy posty, dzięki którym słuchacze wiedzą, o czym jest każdy odcinek.",
     "photo": {
       "t": 1,
       "u": "ekipa-martyna-michalska.webp"
     },
-    "createdAt": "2025-10-01"
+    "createdAt": "2025-10-01",
+    "about": [
+      "Ekipa social mediów – tworzy posty, dzięki którym słuchacze (nowi i stali) wiedzą, o czym jest każdy odcinek!"
+    ],
+    "photoPos": "50% 50%"
   },
   {
     "id": "seed-06",
