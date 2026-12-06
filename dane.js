@@ -177,7 +177,7 @@ window.BAKED_PEOPLE = [
   },
   {
     "id": "seed-08",
-    "name": "Viktoria Flader",
+    "name": "Viks",
     "role": "Prowadząca",
     "team": "MiksTalk",
     "circle": "TKK",
@@ -189,7 +189,11 @@ window.BAKED_PEOPLE = [
       "t": 1,
       "u": "ekipa-victoria-floder.webp"
     },
-    "createdAt": "2025-10-01"
+    "createdAt": "2025-10-01",
+    "about": [
+      "Viktoria Flader — współprowadzi MiksTalk, czyli kognitywistyczne spojrzenie na to, co dzieje się w głowie."
+    ],
+    "photoPos": "50% 50%"
   },
   {
     "id": "seed-09",
