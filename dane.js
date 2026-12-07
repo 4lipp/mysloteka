@@ -33,7 +33,7 @@
      {"id":"identyfikator z linku youtube.com/watch?v=...","title":"...","date":"RRRR-MM-DD"}
    ================================================================== */
 
-window.BUILD_DATE = "2026-12-06";
+window.BUILD_DATE = "2026-12-07";
 
 window.BAKED_PEOPLE = [
   {
@@ -405,6 +405,15 @@ window.BAKED_PEOPLE = [
 
 window.BAKED_NEWS = [
   {
+    "id": "kogninews-lustro-2026-12",
+    "tag": "KogniNews",
+    "title": "KogniNews: czy generatywna AI może wywołać gęsią skórkę?",
+    "text": "Czy sztuczna inteligencja działająca na żywo może poruszyć nas tak jak rozgwieżdżone niebo albo wielka sztuka? W solowym KogniNews Karolina Dembicka bierze na warsztat świeże badanie naukowców z Uniwersytetu w Tampere, opublikowane w Empirical Studies of the Arts. Ich instalacja The Looking Glass to cyfrowe lustro, które w czasie rzeczywistym przekształca odbicie widza za pomocą generatywnej AI. Premiera 7 grudnia.",
+    "link": "https://www.youtube.com/watch?v=9EHvtRu08ro",
+    "spotify": "https://open.spotify.com/episode/62rKeQ12ulZn9FGPpEfSKv",
+    "date": "2026-12-07"
+  },
+  {
     "id": "mindblow-mc-2026-11",
     "tag": "Mindblow",
     "title": "Mindblow: jak przetrwać kryzys na studiach — rozmowa z Małgorzatą Czerwonką",
@@ -474,6 +483,7 @@ window.BAKED_NEWS = [
 ];
 
 window.BAKED_VIDS = [
+  {"id": "9EHvtRu08ro", "title": "Cyfrowe lustro i estetyczny zachwyt — czy generatywna AI może wywołać gęsią skórkę? - KogniNews", "date": "2026-12-07"},
   {"id": "LM3GR709i6A", "title": "Jak przetrwać kryzys na studiach i uniknąć drop-outu? | Małgorzata Czerwonka | Studenckie Mind Blowy", "date": "2026-11-30"},
   {"id": "TpjJXPKpAtg", "title": "Studenckie mind-blowy, czyli rozmowy o pracach naszych studentów. Praca Antoniego Wałejko", "date": "2026-11-23"},
   {"id": "xSWnNYdnacg", "title": "Na co komu dziś - Mikstalk", "date": "2026-11-16"},
