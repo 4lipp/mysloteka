@@ -249,7 +249,8 @@ window.BAKED_PEOPLE = [
     "album": "",
     "bio": "",
     "photo": {
-      "t": 0
+      "t": 1,
+      "u": "ekipa-iwo-bochenek.webp"
     },
     "createdAt": "2026-11-18"
   },
