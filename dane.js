@@ -398,7 +398,8 @@ window.BAKED_PEOPLE = [
     "album": "",
     "bio": "",
     "photo": {
-      "t": 0
+      "t": 1,
+      "u": "ekipa-bartek-steckiewicz.webp"
     },
     "createdAt": "2026-11-26"
   }
