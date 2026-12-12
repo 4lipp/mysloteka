@@ -234,7 +234,8 @@ window.BAKED_PEOPLE = [
     "album": "",
     "bio": "Mówca — nowy głos w ekipie Myśloteki.",
     "photo": {
-      "t": 0
+      "t": 1,
+      "u": "ekipa-daniel-kisiel.webp"
     },
     "createdAt": "2026-11-19"
   },
