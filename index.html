@@ -1411,7 +1411,7 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
     if (!n.link && !n.spotify) return "";
     var cls = primary ? "btn" : "btn ghost sm";
     var out = "";
-    if (n.link && n.spotify && ytIdFromLink(n.link)) {
+    if (n.link && ytIdFromLink(n.link)) {
       out += '<a class="' + cls + ' ibtn" href="' + esc(n.link) + '" target="_blank" rel="noopener" aria-label="YouTube: ' + esc(n.title) + '">' + ICON_YT + "YouTube</a>";
     } else if (n.link) {
       out += '<a class="' + cls + '" href="' + esc(n.link) + '" target="_blank" rel="noopener" aria-label="' + esc(newsBtnLabel(n) + ": " + n.title) + '">' + esc(newsBtnLabel(n)) + "</a>";
@@ -1482,7 +1482,10 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
       (fim && fim.yt
         /* miniaturka YouTube w dużym polu: wersja HD 16:9 bez czarnych pasów; gdy jej nie ma — zwykła z przyciętymi pasami */
         ? '<div class="img ytbox"><img src="https://i.ytimg.com/vi/' + esc(ytIdFromLink(first.link)) + '/maxresdefault.jpg" alt="" width="1280" height="720" onload="if(this.naturalWidth<200){this.onload=null;this.src=\'' + esc(fim.src) + '\';this.classList.add(\'bars\');}" onerror="this.onerror=null;this.src=\'' + esc(fim.src) + '\';this.classList.add(\'bars\');"></div>'
-        : '<img class="img" src="' + esc(featImg) + '" alt="' + esc(featAlt) + '" width="785" height="596">') + "</div>";
+        : fim
+          /* własna grafika aktualności: cały kadr 16:9, jak miniaturka YouTube */
+          ? '<div class="img ytbox"><img src="' + esc(featImg) + '" alt="' + esc(featAlt) + '" width="1600" height="900"></div>'
+          : '<img class="img" src="' + esc(featImg) + '" alt="' + esc(featAlt) + '" width="785" height="596">') + "</div>";
     box.innerHTML = rest.map(function (n, i) { return newsCard(n, i); }).join("");
     var mini = document.getElementById("miniNews");
     if (mini) mini.innerHTML = S.news.slice(0, 3).map(function (n, i) { return newsCard(n, i, "h3"); }).join("");

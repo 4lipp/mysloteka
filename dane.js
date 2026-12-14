@@ -33,7 +33,7 @@
      {"id":"identyfikator z linku youtube.com/watch?v=...","title":"...","date":"RRRR-MM-DD"}
    ================================================================== */
 
-window.BUILD_DATE = "2026-12-07";
+window.BUILD_DATE = "2026-12-14";
 
 window.BAKED_PEOPLE = [
   {
@@ -408,6 +408,7 @@ window.BAKED_PEOPLE = [
 ];
 
 window.BAKED_NEWS = [
+  {"id": "filip-lzy-w-deszczu-2026-12", "tag": "Filip i Świat Jutra", "title": "Łzy w deszczu: co replikanci z Blade Runnera mówią nam o tym, czym jesteśmy", "text": "Nowy odcinek Filipa i Świata Jutra. Blade Runner z 1982 roku jest tu punktem wyjścia do pytań, które w epoce AI brzmią zupełnie inaczej: czym są qualia, czy tożsamość to tylko zbiór wspomnień i gdzie kończy się narzędzie, a zaczyna istota, która zasługuje na coś więcej. Filip opowiada o Davidzie Chalmersie i trudnym problemie świadomości, o nietoperzu Thomasa Nagela i o badaniach Elizabeth Loftus nad fałszywymi wspomnieniami. Premiera 14 grudnia.", "link": "https://www.youtube.com/watch?v=R2Rp38zgV0A", "date": "2026-12-14"},
   {
     "id": "kogninews-lustro-2026-12",
     "tag": "KogniNews",
@@ -487,6 +488,7 @@ window.BAKED_NEWS = [
 ];
 
 window.BAKED_VIDS = [
+  {"id": "R2Rp38zgV0A", "title": "Łzy w deszczu | Co replikanci z Blade Runnera mówią nam o tym, czym jesteśmy - Filip i Świat Jutra", "date": "2026-12-14"},
   {"id": "9EHvtRu08ro", "title": "Cyfrowe lustro i estetyczny zachwyt — czy generatywna AI może wywołać gęsią skórkę? - KogniNews", "date": "2026-12-07"},
   {"id": "LM3GR709i6A", "title": "Jak przetrwać kryzys na studiach i uniknąć drop-outu? | Małgorzata Czerwonka | Studenckie Mind Blowy", "date": "2026-11-30"},
   {"id": "TpjJXPKpAtg", "title": "Studenckie mind-blowy, czyli rozmowy o pracach naszych studentów. Praca Antoniego Wałejko", "date": "2026-11-23"},
