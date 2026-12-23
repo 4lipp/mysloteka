@@ -260,6 +260,16 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .ncard .nimg-wrap:hover .nimg { filter: brightness(1.08); }
   #miniNews .ncard p { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; flex: none; }
   #miniNews .ncard .row { margin-top: auto; }
+  /* plakat (np. pionowa grafika z Instagrama): cały, bez przycinania */
+  .feat .ytbox.poster { background: #4a5747; }
+  .feat .ytbox.poster img { object-fit: contain; }
+  .ncard .nimg.poster { object-fit: contain; background: #4a5747; }
+  /* okienko z ogłoszeniem (np. życzenia świąteczne) */
+  .modal.detail.popup { max-width: 440px; padding: 0 0 22px; overflow: auto; }
+  .modal.detail.popup .pop-img { display: block; width: 100%; height: auto; max-height: 56vh; object-fit: contain; background: #4a5747; border-radius: 20px 20px 0 0; }
+  .modal.detail.popup h2 { margin: 18px 22px 8px; }
+  .modal.detail.popup p { margin: 0 22px 10px; font-size: 15px; line-height: 1.6; color: var(--cream); }
+  .modal.detail.popup .row-btns { margin: 16px 22px 0; }
   .ncard .nimg { display: block; width: calc(100% + 44px); height: auto; max-width: none; margin: -20px -22px 14px; aspect-ratio: 16/9; object-fit: cover; object-position: center 55%; background: #000; }
   .tag {
     display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 1.5px;
@@ -646,6 +656,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   }
   /* Okno modalne */
   body.modal-open { overflow: hidden; }
+  /* baner cookies chowa się na czas otwartego okna, wraca po zamknięciu */
+  body.modal-open .consent { display: none; }
   .modal:focus { outline: none; }
   /* Wstrzymanie wszystkich animacji przyciskiem albo ustawieniem systemu */
   html.motion-off *, html.motion-off *::before, html.motion-off *::after { animation-play-state: paused !important; }
@@ -1423,6 +1435,7 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
   function newsBtnLabel(n) {
     var t = String((n && n.tag) || "");
     if (t === "Instagram") return "Zobacz post";
+    if (/instagram\.com\//.test(String((n && n.link) || ""))) return "Zobacz na Instagramie";
     return "Czytaj / słuchaj";
   }
 
@@ -1443,7 +1456,7 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
       (function () {
         var im = newsImg(n);
         if (!im) return "";
-        var tag = '<img class="nimg" src="' + esc(im.src) + '" alt="' + esc(im.alt) + '" loading="lazy" width="785" height="441" onerror="this.closest(\'.nimg-wrap\') ? this.closest(\'.nimg-wrap\').remove() : this.remove()">';
+        var tag = '<img class="nimg' + (n.imgFit === "contain" ? " poster" : "") + '" src="' + esc(im.src) + '" alt="' + esc(im.alt) + '" loading="lazy" width="785" height="441" onerror="this.closest(\'.nimg-wrap\') ? this.closest(\'.nimg-wrap\').remove() : this.remove()">';
         /* miniaturka filmu jest też klikalna (duplikat linku — ukryty przed czytnikiem i klawiaturą) */
         return n.link ? '<a class="nimg-wrap" href="' + esc(n.link) + '" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">' + tag + "</a>" : tag;
       })() +
@@ -1484,7 +1497,7 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
         ? '<div class="img ytbox"><img src="https://i.ytimg.com/vi/' + esc(ytIdFromLink(first.link)) + '/maxresdefault.jpg" alt="" width="1280" height="720" onload="if(this.naturalWidth<200){this.onload=null;this.src=\'' + esc(fim.src) + '\';this.classList.add(\'bars\');}" onerror="this.onerror=null;this.src=\'' + esc(fim.src) + '\';this.classList.add(\'bars\');"></div>'
         : fim
           /* własna grafika aktualności: cały kadr 16:9, jak miniaturka YouTube */
-          ? '<div class="img ytbox"><img src="' + esc(featImg) + '" alt="' + esc(featAlt) + '" width="1600" height="900"></div>'
+          ? '<div class="img ytbox' + (first.imgFit === "contain" ? " poster" : "") + '"><img src="' + esc(featImg) + '" alt="' + esc(featAlt) + '" width="1600" height="900"></div>'
           : '<img class="img" src="' + esc(featImg) + '" alt="' + esc(featAlt) + '" width="785" height="596">') + "</div>";
     box.innerHTML = rest.map(function (n, i) { return newsCard(n, i); }).join("");
     var mini = document.getElementById("miniNews");
@@ -1732,7 +1745,7 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
       function (el) { return el.offsetParent !== null; });
   }
   function showDialog(opener) {
-    S.dlgOpener = opener || document.activeElement;
+    S.dlgOpener = opener === null ? document.getElementById("tresc") : (opener || document.activeElement);
     var back = document.getElementById("detailBack"), m = document.getElementById("detailModal");
     back.hidden = false;
     document.body.classList.add("modal-open");
@@ -1745,8 +1758,35 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
     if (back.hidden) return;
     back.hidden = true;
     document.body.classList.remove("modal-open");
+    var md = document.getElementById("detailModal");
+    if (md.classList.contains("popup")) { md.classList.remove("popup"); if (S.popupSeen) { S.popupSeen(); S.popupSeen = null; } }
     var o = S.dlgOpener; S.dlgOpener = null;
     if (o && document.body.contains(o)) { try { o.focus(); } catch (e) {} }
+  }
+
+  /* Okienko z ogłoszeniem (window.BAKED_POPUP w dane.js): pokazuje się raz na osobę,
+     tylko do daty "until". Po zamknięciu nie wraca (zapamiętane w przeglądarce). */
+  function maybePopup() {
+    var P = window.BAKED_POPUP;
+    if (!P || !P.id || (P.until && P.until < TODAY)) return;
+    var key = "myslo-popup-" + P.id;
+    try { if (localStorage.getItem(key)) return; } catch (e) {}
+    if (!document.getElementById("detailBack").hidden) return;
+    var m = document.getElementById("detailModal");
+    m.classList.add("popup");
+    m.innerHTML =
+      (P.img ? '<img class="pop-img" src="' + esc(P.img) + '" alt="' + esc(P.imgAlt || "") + '" width="980" height="1211">' : "") +
+      '<h2 id="detailTitle">' + esc(P.title || "") + "</h2>" +
+      (Array.isArray(P.text) ? P.text : [P.text || ""]).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") +
+      '<div class="row-btns">' +
+      (P.link ? '<a class="btn" id="dMore" href="' + esc(P.link) + '">' + esc(P.linkLabel || "Czytaj więcej") + "</a>" : "") +
+      '<button type="button" class="btn ghost" id="dClose">Zamknij</button></div>';
+    function seen() { try { localStorage.setItem(key, "1"); } catch (e) {} }
+    showDialog(null);
+    document.getElementById("dClose").addEventListener("click", seen);
+    var more = document.getElementById("dMore");
+    if (more) more.addEventListener("click", function () { seen(); closeDetail(); });
+    S.popupSeen = seen;
   }
 
   /* ---------- start ---------- */
@@ -1834,6 +1874,7 @@ window.SITE_PHOTOS = {"hero":"hero.webp","logo":"logo.webp","vinyl":"winyl.webp"
     window.addEventListener("hashchange", renderRoute);
     renderRoute();
     loadYT();
+    setTimeout(maybePopup, 700);
   }
 
   if (document.readyState !== "loading") boot();

@@ -33,7 +33,7 @@
      {"id":"identyfikator z linku youtube.com/watch?v=...","title":"...","date":"RRRR-MM-DD"}
    ================================================================== */
 
-window.BUILD_DATE = "2026-12-14";
+window.BUILD_DATE = "2026-12-23";
 
 window.BAKED_PEOPLE = [
   {
@@ -408,6 +408,7 @@ window.BAKED_PEOPLE = [
 ];
 
 window.BAKED_NEWS = [
+  {"id": "swieta-2026", "tag": "Święta", "title": "Wesołych Świąt i szczęśliwego Nowego Roku!", "text": "Wraz z całą ekipą Myśloteki życzymy Wam wesołych, spokojnych i pełnych ciepła Świąt Bożego Narodzenia, spędzonych w gronie najbliższych. Niech ten wyjątkowy czas będzie pełen radości, odpoczynku i pięknych chwil. Życzymy Wam też udanego sylwestra i szczęśliwego Nowego Roku!\n\nRobimy przerwę świąteczną od 18 grudnia do 8 stycznia. Słyszymy się w nowym roku, z nową energią, świeżymi pomysłami i jeszcze większą chęcią do działania!", "link": "https://www.instagram.com/mysloteka_podcast/p/DhGQLZ7AnrR/", "img": "aktualnosc-swieta-2026.webp", "imgFit": "contain", "imgAlt": "Kartka świąteczna Podcastu Myśloteka: Merry Christmas & a Happy New Year. Przerwa świąteczna 18.12–8.01.", "date": "2026-12-18"},
   {"id": "filip-lzy-w-deszczu-2026-12", "tag": "Filip i Świat Jutra", "title": "Łzy w deszczu: co replikanci z Blade Runnera mówią nam o tym, czym jesteśmy", "text": "Nowy odcinek Filipa i Świata Jutra. Blade Runner z 1982 roku jest tu punktem wyjścia do pytań, które w epoce AI brzmią zupełnie inaczej: czym są qualia, czy tożsamość to tylko zbiór wspomnień i gdzie kończy się narzędzie, a zaczyna istota, która zasługuje na coś więcej. Filip opowiada o Davidzie Chalmersie i trudnym problemie świadomości, o nietoperzu Thomasa Nagela i o badaniach Elizabeth Loftus nad fałszywymi wspomnieniami. Premiera 14 grudnia.", "link": "https://www.youtube.com/watch?v=R2Rp38zgV0A", "date": "2026-12-14"},
   {
     "id": "kogninews-lustro-2026-12",
@@ -510,3 +511,18 @@ window.BAKED_VIDS = [
   {"id": "Non0zdqKoD0", "title": "Kod smaku i zła: Jak mózg interpretuje świat - KogniNews", "date": "2026-05-25"},
   {"id": "Xpferucb1Bw", "title": "Koniec Homo sapiens - Filip i świat jutra", "date": "2026-05-18"}
 ];
+
+/* Okienko po wejściu na stronę (pokazuje się raz, do daty "until"). Żeby je wyłączyć: window.BAKED_POPUP = null; */
+window.BAKED_POPUP = {
+  "id": "swieta-2026",
+  "until": "2027-01-08",
+  "img": "aktualnosc-swieta-2026.webp",
+  "imgAlt": "Kartka świąteczna Podcastu Myśloteka: Merry Christmas & a Happy New Year. Przerwa świąteczna 18.12–8.01.",
+  "title": "Wesołych Świąt!",
+  "text": [
+    "Cała ekipa Myśloteki życzy Wam spokojnych, ciepłych Świąt w gronie najbliższych, udanego sylwestra i szczęśliwego Nowego Roku!",
+    "Robimy przerwę od 18 grudnia do 8 stycznia. Słyszymy się w nowym roku!"
+  ],
+  "link": "#/aktualnosci",
+  "linkLabel": "Zobacz aktualność"
+};
