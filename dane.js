@@ -526,3 +526,19 @@ window.BAKED_POPUP = {
   "link": "#/aktualnosci",
   "linkLabel": "Zobacz aktualność"
 };
+
+/* „Od czego zacząć” na stronie głównej: 3 odcinki (id z YouTube) + jedno zdanie, dlaczego warto. */
+window.BAKED_PICKS = [
+  {
+    "id": "cj2iLkh_DpE",
+    "why": "Nasz najczęściej oglądany odcinek. Fizyka, filozofia i pytanie, czy wszystko wokół to tylko kod."
+  },
+  {
+    "id": "9EHvtRu08ro",
+    "why": "KogniNews w pigułce: jedno świeże badanie, rozłożone na części bez akademickiego zadęcia."
+  },
+  {
+    "id": "TpjJXPKpAtg",
+    "why": "Studenckie mind-blowy: rozmowa o pracy naszego studenta. Tak brzmi nauka robiona tuż obok."
+  }
+];
